@@ -1,4 +1,4 @@
-# Alex Mercer — Embedded Systems Portfolio
+# ADEM KHALIL — Embedded Systems Portfolio
 
 A dark, PCB-inspired portfolio template built for an electronics / embedded
 systems engineer. No frameworks, no build step — just HTML, CSS and vanilla JS.
