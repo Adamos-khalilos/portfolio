@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khalil Adem — Electronics & Embedded Systems Engineer</title>
+<meta name="description" content="Portfolio of Khalil Adem, Electronics Engineer specializing in Embedded Systems and IoT — STM32/ESP32 firmware, computer vision and real-time systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Trace rail: the signature element. A continuous copper trace with via-nodes
+     that runs the length of the page and "powers up" as the visitor scrolls,
+     like signal travelling a board from input to output. -->
+<svg class="trace-rail" id="traceRail" viewBox="0 0 40 4000" preserveAspectRatio="none" aria-hidden="true">
+  <path id="traceRailBase" class="trace-rail__base" d="M20,0 L20,4000" />
+  <path id="traceRailFill" class="trace-rail__fill" d="M20,0 L20,4000" />
+</svg>
+<div class="vias" id="viaContainer" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="Khalil Adem — home">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="9" y="9" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M15 2V9M15 21V28M2 15H9M21 15H28M5.5 5.5L9.5 9.5M24.5 5.5L20.5 9.5M5.5 24.5L9.5 20.5M24.5 24.5L20.5 20.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span>K. ADEM</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn--ghost" href="assets/Khalil-Adem-Resume.pdf" download>Resume</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span>Open to internships — 2026</p>
+        <h1 class="hero-title">
+          Khalil Adem
+          <span class="hero-title__role">Electronics Engineer — Embedded Systems &amp; IoT</span>
+        </h1>
+        <p class="hero-lede">
+         I build the layer where hardware and software must agree with each other — 
+         microcontroller firmware, sensor pipelines, and the occasional neural network squeezed onto an ESP32.
+          Engineering student at FST Tunis, looking for an internship to put real-time systems into the real world.
+
+
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn--primary">View projects</a>
+          <a href="#contact" class="btn btn--outline">Get in touch</a>
+        </div>
+      </div>
+
+      <aside class="spec-box" aria-label="Quick facts">
+        <div class="spec-box__head">
+          <span>DATASHEET</span>
+          <span>REV 2026.1</span>
+        </div>
+        <dl class="spec-list">
+          <div><dt>Focus</dt><dd>Electronics . Embedded Systems · IoT</dd></div>
+          <div><dt>Based in</dt><dd>Tunis, Tunisia</dd></div>
+          <div><dt>Languages</dt><dd>Arabic · French · English</dd></div>
+          <div><dt>Core stack</dt><dd>C / C++ · STM32 · ESP32</dd></div>
+          <div><dt>Status</dt><dd><span class="status-pill">Open to internships</span></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-eyebrow">About</p>
+      <div class="about-grid">
+        <div class="about-photo" role="img" aria-label="Headshot of Khalil Adem">
+          <img src="assets/khalil-adem.jpg" alt="Khalil Adem — Electronics Engineer" />
+          </div>
+          <div class="about-copy">
+          <h2>I like turning circuits into things that can sense, decide, and respond.</h2>
+          <p>
+          Electronics and Embedded Systems engineering student focused on microcontrollers, RTOS, embedded C, IoT, AI, and robotics.
+          Through IEEE, technical projects, and engineering competitions, I've developed hands-on experience building intelligent embedded solutions.
+          Currently seeking internship opportunities to apply and expand my engineering skills.
+          </p>
+          <p>
+           I'm passionate about the intersection of hardware and software, where timing, reliability, and intelligence matter.
+           As an IEEE member since 2024, I've built embedded and IoT projects, participated in hackathons such as Cypher Out 5.0 and FNCT Hackathon 2026, 
+           and attended ICRA 2026 Satellite School. Outside of academics, I enjoy AI, IoT, and robotics, and I'm currently seeking an internship to apply 
+           these skills in a professional engineering environment.
+          </p>  
+          <ul class="fact-row">
+            <li><strong>2</strong><span>IEEE RAS projects shipped</span></li>
+            <li><strong>6</strong><span>Technical certifications</span></li>
+            <li><strong>3+</strong><span>Languages spoken</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <p class="section-eyebrow">Skills</p>
+      <h2 class="section-title">From copper to code</h2>
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <header class="skill-card__head">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="6" y="6" width="12" height="12" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Hardware</h3>
+          </header>
+          <ul>
+            <li>Microcontrollers: STM32, ESP32, Arduino, Raspberry Pi</li>
+            <li>Sensors &amp; actuators integration</li>
+            <li>PCB design &amp; schematic capture (Altium,KiCAD)</li>
+            <li>Digital electronics fundamentals</li>
+            <li>Signal processing basics</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <header class="skill-card__head">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M8 9l-5 3 5 3M16 9l5 3-5 3M13.5 5l-3 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Firmware &amp; Software</h3>
+          </header>
+          <ul>
+            <li>C, C++, Assembly for embedded targets</li>
+            <li>Python, MicroPython, Java</li>
+            <li>RTOS fundamentals &amp; real-time design</li>
+            <li>Computer vision basics (CNN) on embedded hardware</li>
+            <li>Symfony, JavaFX / Scene Builder</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <header class="skill-card__head">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 17l6-6 4 4 8-8M21 7v6M21 7h-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Tools &amp; Protocols</h3>
+          </header>
+          <ul>
+            <li>Altium, STM32CubeMX, Arduino IDE</li>
+            <li>Wokwi simulation, Autodesk Fusion 360</li>
+            <li>UART, SPI, I2C, MQTT</li>
+            <li>Word, Excel, PowerPoint</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="section-eyebrow">Experience</p>
+      <h2 class="section-title">Signal path so far</h2>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-marker">01</div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <h3>IEEE RAS Member &amp; Hackathon Competitor</h3>
+              <span class="timeline-date">2024 — Present</span>
+            </div>
+            <p class="timeline-org">IEEE Robotics &amp; Automation Society · Tunis, Tunisia</p>
+            <p>
+              Active member contributing to embedded and IoT team projects,
+              including an emotion-aware desk assistant and a smart parking
+              system. Competed in Cypher Out 5.0 and the FNCT Hackathon 2026.
+            </p>
+            <ul class="timeline-tags">
+              <li>IEEE RAS</li><li>Embedded Systems</li><li>IoT</li><li>Hackathons</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="timeline-item">
+          <div class="timeline-marker">02</div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <h3>Embedded Systems Intern</h3>
+              <span class="timeline-date">Summer 2026</span>
+            </div>
+            <p class="timeline-org">CSF · Tunisia</p>
+            <p>
+              Designed and built a full-stack cardiac monitoring system on
+              STM32F407: real-time signal acquisition, on-device arrhythmia
+              classification with NanoEdge AI, AES-128-CBC encrypted SD card
+              logging, and live MQTT telemetry to a companion Android app via
+              ESP32.
+            </p>
+            <ul class="timeline-tags">
+              <li>STM32</li><li>Embedded C</li><li>NanoEdge AI</li><li>MQTT</li><li>Android</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="timeline-item">
+          <div class="timeline-marker">03</div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <h3>Logistics Process Observation</h3>
+              <span class="timeline-date">Observation internship</span>
+            </div>
+            <p class="timeline-org">Postal Sorting Center · Tunisia</p>
+            <p>
+              Observed the operational flow of a postal logistics center,
+              including quality-control procedures and adherence to
+              processing-time deadlines.
+            </p>
+            <ul class="timeline-tags">
+              <li>Operations</li><li>Quality Control</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <p class="section-eyebrow">Projects</p>
+      <h2 class="section-title">Selected builds</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card project-card--featured">
+          <div class="project-card__media" aria-hidden="true">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="240" class="pcb-bg"/>
+              <g class="pcb-traces" stroke="currentColor" fill="none" stroke-width="1.4">
+                <path d="M20,60 H100 V180 H160 V60 H240 V180 H300 V60 H380"/>
+                <path d="M20,190 H160 V150 H320 V190 H380"/>
+                <path d="M60,20 V220"/>
+              </g>
+              <circle cx="100" cy="60" r="4" class="pcb-via"/>
+              <circle cx="160" cy="180" r="4" class="pcb-via"/>
+              <circle cx="240" cy="60" r="4" class="pcb-via"/>
+              <circle cx="300" cy="180" r="4" class="pcb-via"/>
+              <rect x="170" y="90" width="60" height="40" rx="2" class="pcb-chip"/>
+            </svg>
+          </div>
+          <div class="project-card__body">
+            <h3>Cardiac Monitor — Embedded AI Arrhythmia Classifier</h3>
+            <p>
+              STM32-based cardiac monitoring system. Samples the analog signal
+              via ADC and runs on-device inference with NanoEdge AI to classify
+              heart rhythm in real time (normal, tachycardia, bradycardia,
+              arrhythmia), displays results on an I2C LCD, and logs every
+              reading to an SD card — with a parallel AES-128-CBC encrypted
+              log stream and live UART telemetry to an ESP32.
+            </p>
+            <ul class="tag-list">
+              <li><span class="tag-key">MCU</span>STM32F4</li>
+              <li><span class="tag-key">AI</span>NanoEdge AI</li>
+              <li><span class="tag-key">SECURITY</span>AES-128-CBC</li>
+              <li><span class="tag-key">STORAGE</span>SD / FatFs</li>
+              <li><span class="tag-key">DISPLAY</span>LCD I2C</li>
+              <li><span class="tag-key">LANG</span>C</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Adamos-khalilos/cardiac_monitor" target="_blank">Source →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section class="section" id="education">
+    <div class="container">
+      <p class="section-eyebrow">Education &amp; Certifications</p>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <h3>Engineering Cycle — Electronics &amp; Embedded Systems</h3>
+          <p class="edu-meta">Faculty of Sciences of Tunis· In progress</p>
+          <p>Preceded by the MPI preparatory cycle at FST and a Baccalauréat in the Technical Sciences track, completed with high distinction (Mention Très Bien). Core coursework: microcontrollers, RTOS, signal processing, digital electronics, advanced C programming.</p>
+        </div>
+        <div class="edu-card">
+          <h3>Certifications</h3>
+          <ul class="cert-list">
+            <li>Fundamentals of Deep Learning — NVIDIA, Oct 2025</li>
+            <li>Arduino — Mediterranean Global Training, Sep 2025</li>
+            <li>ESP32 with MicroPython — Mediterranean Global Training, Sep 2025</li>
+            <li>Edge AI &amp; IoT Bootcamp — IEEE RAS x Maker Skills, 2026</li>
+            <li>CCNA — Cisco, 2025</li>
+            <li>C Programming Advanced — Cisco, 2025</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section section--contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-text">
+        <p class="section-eyebrow">Contact</p>
+        <h2 class="section-title">Let's connect the dots.</h2>
+        <p>
+          Looking for an internship where I can contribute to real embedded
+          systems and IoT projects. I speak Arabic, French and English (plus
+          a bit of German) — reach out by email or phone, I check both daily.
+        </p>
+        <ul class="contact-links">
+          <li><a href="mailto:ademkhalil815@gmail.com">ademkhalil815@gmail.com</a></li>
+          <li><a href="tel:+21624176703">+216 24 176 703</a></li>
+          <li><a href="https://github.com/Adamos-khalilos" target="_blank" rel="noopener">github.com/Adamos-khalilos</a></li>
+          <li><a href="#" aria-label="Tunis, Tunisia location">Tunis, Tunisia</a></li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© 2026 Khalil Adem. Built from scratch, traced by hand.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
